@@ -3,7 +3,7 @@
 Überischtlicher Kalender mit den Öffnungstagen des Plopsalandes, und den für das Light Ticket gesperrten Tagen.  
 Zur planung sind zudem die Schul-Ferien von Baden-Würtemberg eingeblendet.
 
-![loading-ag-99](\docs\calender_screenshot.png)
+![loading-ag-99](./docs/calender_screenshot.png)
 
 ### [📅 Plopsa Kelender öffnen](https://tobse.eu/docs/plopsaland/)
 
